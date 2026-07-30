@@ -1,0 +1,1 @@
+there are three streams or file descriptors or files opened and available to a process. 
